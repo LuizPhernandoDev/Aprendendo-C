@@ -35,11 +35,11 @@ Registro da minha jornada de aprendizado na **linguagem C**, com exercícios de 
 
 | Projeto | Descrição |
 |---|---|
-| [Jogo da Velha](LINK-DO-REPOSITORIO) | Jogo da velha para jogar no terminal |
+| [Jogo da Velha](LINK-DO-REPOSITORIOhttps://github.com/LuizPhernandoDev/jogo_da_velha) | Jogo da velha para jogar no terminal |
 
 ## 🔗 Outros repositórios
 
-- [Estruturas de Dados em C](LINK-DO-REPOSITORIO) *(em breve)*: listas, pilhas, filas e árvores
+- [Estruturas de Dados em C](https://github.com/LuizPhernandoDev/Estrutura_de_dados) *(em breve)*: listas, pilhas, filas e árvores
 
 ## 🛠️ Tecnologias e ferramentas
 
